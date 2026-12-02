@@ -184,6 +184,7 @@ generate:
 verify: generate
 	go mod tidy
 	go fmt ./...
+	bash ./hack/verify-migrations.sh
 	$(GOLANGCI_LINT) run ./...
 
 test:
